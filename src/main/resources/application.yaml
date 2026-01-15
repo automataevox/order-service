@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: order-service
+  jpa:
+    hibernate:
+      ddl-auto: update
+    defer-datasource-initialization: true
